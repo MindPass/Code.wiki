@@ -1,1 +1,0 @@
-Bienvenue sur l'aide de MindPass !
