@@ -4,7 +4,7 @@
 Après avoir visité [mindpass.fr](http://www.mindpass.fr/) ou [notre page de téléchargement GitHub](https://github.com/MindPass/Code/releases), téléchargez l'exécutable sur votre ordinateur.
 
 ## Installation
-Une fois le téléchargement accompli, double-cliquez sur le fichier `*.msi`.
+Une fois le téléchargement terminé, double-cliquez sur le fichier `*.msi`.
 
 Suivez les indications (dossier d'installation, création d'un raccourci sur le bureau, etc.) et attendez la fin de l'installation.
 
