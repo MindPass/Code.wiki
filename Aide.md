@@ -28,4 +28,10 @@ Une fois ces informations renseignées, cliquez sur la touche `Entrée` ou bien 
 
 ## Page de progression
 
+La connexion s'effectue en IMAP et vos mail sont scannés de façon sécurisée, notamment par le cryptage des données récupérées.
+
+Une barre de progression indique l'avancement de la recherche dans votre boîte mail.
+
+Une fois les 100% atteints, cliquez en bas de la fenêtre sur `Suivant`.
+
 ## Page de gestion
