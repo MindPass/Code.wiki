@@ -40,9 +40,9 @@ L'espace central résume, pour chaque ligne, le site, l'identifiant et le mot de
 
 Plusieurs situations sont envisageables.
 
-1. Le site, l'identifiant et le mot de passe ont bien été détectés. Il ne manque plus que l'assignation d'une catégorie à ce site. Pour associer une **catégorie** à un site, consultez les paragraphes _#ajout-dune-cat%C3%A9gorie_ et _#assigner-une-cat%C3%A9gorie-%C3%A0-un-site_
+1. Le site, l'identifiant et le mot de passe ont bien été détectés. Il ne manque plus que l'assignation d'une catégorie à ce site. Pour associer une **catégorie** à un site, consultez les paragraphes _[Ajout d'une catégorie](#ajout-dune-cat%C3%A9gorie)_ et _[Assigner une catégorie à un site](#assigner-une-cat%C3%A9gorie-%C3%A0-un-site)_.
 
-2. Le site, l'identifiant ont bien été détectés. Il manque cependant la catégorie et le mot de passe associés. Pour associer un **mot de passe** à un site, consultez les paragraphes 
+2. Le site, l'identifiant ont bien été détectés. Il manque cependant la catégorie et le mot de passe associés. Pour associer un **mot de passe** à un site, consultez les paragraphes _[Ajout d'un mot de passe](#ajout-dun-mot-de-passe)_ et _[Assigner un mot de passe à un site](#assigner-un-mot-de-passe-%C3%A0-un-site)_.
 
 3. Seul le site est détecté. Il manque donc la catégorie, le mot de passe et l’identifiant associés. Pour associer un **identifiant** à un site, consultez les paragraphes __
 
@@ -70,5 +70,5 @@ Vous souhaitez associer un site à une catégorie apparaissant dans la colonne d
 
 ### Ajouter un site manquant
 
-Cliquez sur `Ajouter un site` en bas de la fenêtre, au centre. Tapez le nom du site puis validez en tapant sur la touche `Entrée` ou en cliquant sur le symbole :heavy_check_mark: .
+Cliquez sur `Ajouter un site` en bas de la fenêtre, au centre. Tapez le nom du site puis validez en tapant sur la touche `Entrée` ou en cliquant sur le symbole :heavy_check_mark:.
  
