@@ -15,7 +15,7 @@ Si l'installation s'est bien passée, alors vous pouvez maintenant utiliser Mind
 
 # Utiliser MindPass
 
-## Page d'accueil
+## 1 - Page d'accueil
 
 Il vous est demandé une adresse mail et un mot de passe. Ceux-ci sont utiles pour se connecter à votre compte email sur lequel vous voulez rechercher vos sites d'inscriptions, ainsi que les identifiants et mots de passe associés. MindPass prend en charge de nombreux services de messagerie, parmi lesquels :
 * Gmail
@@ -26,15 +26,15 @@ Il vous est demandé une adresse mail et un mot de passe. Ceux-ci sont utiles po
 
 Une fois ces informations renseignées, cliquez sur la touche `Entrée` ou bien sur le bouton `Se connecter`.
 
-## Page de progression
+## 2 - Page de progression
 
-La connexion s'effectue en IMAP et vos mail sont scannés de façon sécurisée, notamment par le cryptage des données récupérées.
+La connexion s'effectue en IMAP et vos mails sont scannés de façon sécurisée, notamment par le cryptage des données récupérées.
 
 Une barre de progression indique l'avancement de la recherche dans votre boîte mail.
 
 Une fois les 100% atteints, cliquez en bas de la fenêtre sur `Suivant`.
 
-## Page de gestion
+## 3 - Page de gestion
 
 L'espace central résume, pour chaque ligne, le site, l'identifiant et le mot de passe trouvés précédemment par l'algorithme de MindPass.
 
@@ -70,4 +70,8 @@ Vous souhaitez associer un mot de passe apparaissant dans la colonne des mots de
 
 ### Assigner une catégorie à un site
 
-Vous souhaitez associer un site à une catégorie apparaissant dans la colonne des catégories (à gauche de la fenêtre). Situez-vous dans la partie centrale de la fenêtre, sur la ligne correspond au site visé, et déroulez le menu correspondant aux catégories. Sélectionnez la catégorie que vous souhaitiez associer à ce site. 
+Vous souhaitez associer un site à une catégorie apparaissant dans la colonne des catégories (à gauche de la fenêtre). Situez-vous dans la partie centrale de la fenêtre, sur la ligne correspond au site visé, et déroulez le menu correspondant aux catégories. Sélectionnez la catégorie que vous souhaitiez associer à ce site.
+
+# Aide en vidéo
+
+Vous pouvez aussi retrouver des tutoriels vidéos sur (notre chaîne YouTube)[https://www.youtube.com/].
