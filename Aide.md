@@ -74,4 +74,4 @@ Vous souhaitez associer un site à une catégorie apparaissant dans la colonne d
 
 # Aide en vidéo
 
-Vous pouvez aussi retrouver des tutoriels vidéos sur [notre chaîne YouTube](https://www.youtube.com/user/MindPass).
+Vous pouvez aussi retrouver des tutoriels vidéos sur [notre chaîne YouTube](https://www.youtube.com/channel/UCvYdIJsteU5PSTyIutunWwg).
